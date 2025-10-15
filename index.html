@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weed Legal - Premium High THC Hemp Flower</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8fafc;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #065f46 0%, #059669 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .cart-btn {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .cart-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #1f2937 0%, #374151 100%);
+            color: white;
+            text-align: center;
+            padding: 4rem 0;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .highlight {
+            color: #10b981;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .wholesale-info {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 0.5rem;
+            padding: 1rem;
+            margin-top: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Filters */
+        .filters {
+            background: white;
+            padding: 2rem 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .filter-section {
+            margin-bottom: 1rem;
+        }
+
+        .filter-label {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .filter-buttons {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.5rem 1rem;
+            border: 2px solid #d1d5db;
+            background: white;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .filter-btn:hover {
+            border-color: #059669;
+        }
+
+        .filter-btn.active {
+            background: #059669;
+            color: white;
+            border-color: #059669;
+        }
+
+        /* Products Grid */
+        .products {
+            padding: 3rem 0;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-name {
+            font-size: 1.25rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-type {
+            color: #6b7280;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-location {
+            background: #f3f4f6;
+            color: #374151;
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+            display: inline-block;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-description {
+            color: #6b7280;
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+
+        .product-effects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .effect-tag {
+            background: #ecfdf5;
+            color: #065f46;
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+        }
+
+        .product-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #059669;
+        }
+
+        .product-thc {
+            color: #6b7280;
+            font-size: 0.875rem;
+        }
+
+        .btn {
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            font-weight: 500;
+            text-decoration: none;
+            border: none;
+        }
+
+        .btn-primary {
+            background: #059669;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #047857;
+        }
+
+        .btn-secondary {
+            background: #f3f4f6;
+            color: #374151;
+        }
+
+        .btn-secondary:hover {
+            background: #e5e7eb;
+        }
+
+        /* Cart */
+        .cart-dropdown {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            background: white;
+            border: 1px solid #e5e7eb;
+            border-radius: 0.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            width: 400px;
+            max-height: 500px;
+            overflow-y: auto;
+            z-index: 1000;
+            display: none;
+        }
+
+        .cart-dropdown.show {
+            display: block;
+        }
+
+        .cart-header {
+            padding: 1rem;
+            border-bottom: 1px solid #e5e7eb;
+            font-weight: 600;
+        }
+
+        .cart-empty {
+            padding: 2rem;
+            text-align: center;
+            color: #6b7280;
+        }
+
+        .cart-items {
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        .cart-item {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            border-bottom: 1px solid #f3f4f6;
+            gap: 1rem;
+        }
+
+        .cart-item-image {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 0.5rem;
+        }
+
+        .cart-item-info {
+            flex: 1;
+        }
+
+        .cart-item-name {
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .cart-item-details {
+            font-size: 0.75rem;
+            color: #6b7280;
+        }
+
+        .cart-item-price {
+            font-weight: 600;
+            color: #059669;
+        }
+
+        .cart-item-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .qty-btn {
+            width: 30px;
+            height: 30px;
+            border: 1px solid #d1d5db;
+            background: white;
+            border-radius: 0.25rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .qty-btn:hover {
+            background: #f3f4f6;
+        }
+
+        .cart-summary {
+            padding: 1rem;
+            border-top: 1px solid #e5e7eb;
+            background: #f9fafb;
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .cart-actions {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1f2937;
+            color: white;
+            padding: 3rem 0;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: #10b981;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 2rem;
+            border-radius: 1rem;
+            width: 90%;
+            max-width: 600px;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: black;
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.5rem;
+            border: 1px solid #d1d5db;
+            border-radius: 0.5rem;
+        }
+
+        .form-group textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .cart-dropdown {
+                width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">weed.legal</div>
+                <div style="position: relative;">
+                    <button class="cart-btn" onclick="toggleCart()">
+                        🛒 Cart <span id="cart-count">0</span>
+                    </button>
+                    <div class="cart-dropdown" id="cart-dropdown">
+                        <div class="cart-header">Order Cart (<span id="cart-header-count">0</span>)</div>
+                        <div id="cart-content">
+                            <div class="cart-empty">No items in cart</div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Premium High THC<br><span class="highlight">Hemp Flower</span></h1>
+            <p>Discover our curated collection of exotic strains from California and Oregon's finest growers. Quality, potency, and authenticity guaranteed.</p>
+            <div class="wholesale-info">
+                <p><strong>🏢 Wholesale Only • 1 LB Minimum Order</strong></p>
+                <p>We don't do QPs or packaged products unless specifically mentioned</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="filters">
+        <div class="container">
+            <div class="filter-section">
+                <span class="filter-label">Category:</span>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterByCategory('all')">All Categories</button>
+                    <button class="filter-btn" onclick="filterByCategory('light-dep')">Light Dep</button>
+                    <button class="filter-btn" onclick="filterByCategory('indoor')">Indoor</button>
+                    <button class="filter-btn" onclick="filterByCategory('exotic')">Exotic</button>
+                    <button class="filter-btn" onclick="filterByCategory('artisan-exotic')">Artisan Exotic</button>
+                    <button class="filter-btn" onclick="filterByCategory('indoor-exotic')">Indoor Exotic</button>
+                </div>
+            </div>
+            <div class="filter-section">
+                <span class="filter-label">Location:</span>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterByLocation('all')">All Locations</button>
+                    <button class="filter-btn" onclick="filterByLocation('oregon')">Oregon</button>
+                    <button class="filter-btn" onclick="filterByLocation('california')">California</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="container">
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@weed.legal</p>
+                    <p>Send Text: 414-241-8123</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <p>Licensed Hemp Distributor</p>
+                    <p>Compliant with State Regulations</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Invoice Modal -->
+    <div id="invoiceModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create Invoice</h2>
+                <span class="close" onclick="closeInvoiceModal()">&times;</span>
+            </div>
+            <form id="invoiceForm">
+                <div class="form-group">
+                    <label for="salesperson">Sales Representative Name *</label>
+                    <input type="text" id="salesperson" name="salesperson" required>
+                </div>
+                <div class="form-group">
+                    <label for="storeName">Store Name *</label>
+                    <input type="text" id="storeName" name="storeName" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactName">Contact Name</label>
+                    <input type="text" id="contactName" name="contactName">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea id="address" name="address"></textarea>
+                </div>
+                <div style="display: flex; gap: 1rem; justify-content: flex-end;">
+                    <button type="button" class="btn btn-secondary" onclick="closeInvoiceModal()">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Generate Invoice</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Product data
+        const products = [
+            // Oregon Exotics
+            {
+                id: 1,
+                name: "Alien Rock Candy",
+                type: "Indica Dominant Hybrid",
+                category: "exotic",
+                location: "oregon",
+                price: 1350,
+                image: "alien_rock_candy.jpeg",
+                description: "An 80/20 indica-dominant hybrid known for its sweet fruity yet mind-meltingly sour flavor. Perfect for end-of-day relaxation with full body and mind effects.",
+                effects: ["Relaxed", "Sleepy", "Happy", "Euphoric"],
+                thc: "19-24%"
+            },
+            {
+                id: 2,
+                name: "Jet Fuel Gelato",
+                type: "Hybrid",
+                category: "exotic",
+                location: "oregon",
+                price: 1350,
+                image: "jet_fuel_gelato.jpeg",
+                description: "A fast-hitting hybrid that delivers immediate cerebral effects. Known for its energizing properties and creative mind enhancement.",
+                effects: ["Energetic", "Creative", "Uplifted", "Focused"],
+                thc: "20-26%"
+            },
+            {
+                id: 3,
+                name: "El Chivo",
+                type: "Indica Dominant Hybrid",
+                category: "exotic",
+                location: "oregon",
+                price: 1350,
+                image: "el_chivo.jpeg",
+                description: "A 70/30 indica-dominant hybrid with grape soda and fuel flavors. Perfect for relaxing afternoons with heavy sedative effects.",
+                effects: ["Relaxed", "Sedated", "Happy", "Sleepy"],
+                thc: "22-28%"
+            },
+            {
+                id: 4,
+                name: "$5 Milkshake",
+                type: "Hybrid",
+                category: "exotic",
+                location: "oregon",
+                price: 1350,
+                image: "five_dollar_milkshake.jpeg",
+                description: "A creamy, sweet strain with balanced effects. Known for its smooth smoke and dessert-like flavor profile.",
+                effects: ["Balanced", "Happy", "Relaxed", "Euphoric"],
+                thc: "18-23%"
+            },
+            {
+                id: 5,
+                name: "Lemon Cherry Gelato",
+                type: "Hybrid",
+                category: "exotic",
+                location: "oregon",
+                price: 1350,
+                image: "lemon_cherry_gelato.jpeg",
+                description: "A flavorful hybrid combining citrus and cherry notes. Offers balanced effects perfect for any time of day.",
+                effects: ["Happy", "Uplifted", "Creative", "Relaxed"],
+                thc: "20-25%"
+            },
+            {
+                id: 6,
+                name: "Cheetah Piss",
+                type: "Sativa Dominant Hybrid",
+                category: "exotic",
+                location: "oregon",
+                price: 1350,
+                image: "cheetah_piss.jpeg",
+                description: "A potent sativa-dominant hybrid with unique terpene profile. Known for its energizing and uplifting effects.",
+                effects: ["Energetic", "Uplifted", "Creative", "Focused"],
+                thc: "21-27%"
+            },
+            {
+                id: 7,
+                name: "Coked Out Girl Scout",
+                type: "Indica Dominant Hybrid",
+                category: "exotic",
+                location: "oregon",
+                price: 1350,
+                image: "coked_out_girl_scout.jpeg",
+                description: "A powerful indica-dominant hybrid with cookie-like flavors. Delivers strong relaxation and stress relief.",
+                effects: ["Relaxed", "Happy", "Euphoric", "Sleepy"],
+                thc: "23-29%"
+            },
+            // Oregon Light Dep
+            {
+                id: 8,
+                name: "Jealousy #5",
+                type: "Hybrid",
+                category: "light-dep",
+                location: "oregon",
+                price: 750,
+                image: "jealousy_5_light_dep.jpeg",
+                description: "A balanced hybrid with fruity and earthy flavors. Known for its mood-enhancing and relaxing effects.",
+                effects: ["Happy", "Relaxed", "Uplifted", "Creative"],
+                thc: "18-22%"
+            },
+            {
+                id: 9,
+                name: "Animal Cookies",
+                type: "Indica Dominant Hybrid",
+                category: "light-dep",
+                location: "oregon",
+                price: 750,
+                image: "animal_cookies_light_dep.jpeg",
+                description: "A potent indica-dominant hybrid with sweet and sour flavors. Delivers heavy relaxation and stress relief.",
+                effects: ["Relaxed", "Sleepy", "Happy", "Euphoric"],
+                thc: "20-25%"
+            },
+            {
+                id: 10,
+                name: "Jack Herer",
+                type: "Sativa Dominant Hybrid",
+                category: "light-dep",
+                location: "oregon",
+                price: 750,
+                image: "jack_herer_light_dep.jpeg",
+                description: "A legendary sativa-dominant strain with spicy, pine-scented flavors. Known for clear-headed and creative effects.",
+                effects: ["Energetic", "Creative", "Uplifted", "Focused"],
+                thc: "17-24%"
+            },
+            // California Artisan Exotics
+            {
+                id: 11,
+                name: "Dante's Inferno",
+                type: "Indica Dominant Hybrid",
+                category: "artisan-exotic",
+                location: "california",
+                price: 1500,
+                image: "alien_rock_candy.jpeg",
+                description: "A potent indica-dominant hybrid with 27-29% THC. Known for its uplifting focus and creativity followed by deep relaxation and sedative effects.",
+                effects: ["Relaxed", "Creative", "Sleepy", "Euphoric"],
+                thc: "27-29%"
+            },
+            {
+                id: 12,
+                name: "Cookies & Cream",
+                type: "Hybrid",
+                category: "artisan-exotic",
+                location: "california",
+                price: 1400,
+                image: "jet_fuel_gelato.jpeg",
+                description: "An evenly balanced hybrid with dessert-like sweet and creamy flavors. Provides euphoric and relaxing effects with 20-25% THC.",
+                effects: ["Happy", "Euphoric", "Relaxed", "Creative"],
+                thc: "20-25%"
+            },
+            {
+                id: 13,
+                name: "Sherbert Cake",
+                type: "Indica Dominant Hybrid",
+                category: "artisan-exotic",
+                location: "california",
+                price: 1400,
+                image: "sherbert_cake_ca.jpeg",
+                description: "An 85% indica strain with sherbet-like flavors. Sweet and fruity with citrus notes and relaxing indica effects.",
+                effects: ["Relaxed", "Happy", "Sleepy", "Euphoric"],
+                thc: "22-27%"
+            },
+            {
+                id: 14,
+                name: "White Widow",
+                type: "Sativa Dominant Hybrid",
+                category: "artisan-exotic",
+                location: "california",
+                price: 1450,
+                image: "white_widow_ca.jpeg",
+                description: "A legendary sativa-dominant strain known for its energizing and uplifting effects. Perfect for daytime use with clear-headed focus.",
+                effects: ["Energetic", "Uplifted", "Creative", "Focused"],
+                thc: "25-29%"
+            },
+            {
+                id: 15,
+                name: "Tropicana",
+                type: "Sativa Dominant Hybrid",
+                category: "artisan-exotic",
+                location: "california",
+                price: 1500,
+                image: "tropicana_ca.jpeg",
+                description: "A tropical sativa with citrus flavors and energizing effects. Known for its mood-enhancing and creative properties.",
+                effects: ["Energetic", "Happy", "Uplifted", "Creative"],
+                thc: "28-30%"
+            },
+            {
+                id: 16,
+                name: "London Pound Cake",
+                type: "Indica Dominant Hybrid",
+                category: "artisan-exotic",
+                location: "california",
+                price: 1500,
+                image: "london_pound_cake_ca.jpeg",
+                description: "A sweet indica-dominant strain with cake-like flavors. Provides deep relaxation and stress relief with potent effects.",
+                effects: ["Relaxed", "Sleepy", "Happy", "Euphoric"],
+                thc: "28-30%"
+            },
+            {
+                id: 17,
+                name: "Black Cherry Runtz",
+                type: "Hybrid",
+                category: "artisan-exotic",
+                location: "california",
+                price: 1450,
+                image: "black_cherry_runtz_ca_real.jpeg",
+                description: "A balanced hybrid with sweet cherry flavors and colorful appearance. Offers euphoric and relaxing effects.",
+                effects: ["Happy", "Euphoric", "Relaxed", "Creative"],
+                thc: "30-32%"
+            },
+            {
+                id: 18,
+                name: "Rainbow Beltz",
+                type: "Hybrid",
+                category: "artisan-exotic",
+                location: "california",
+                price: 1500,
+                image: "rainbow_beltz_ca_real.jpeg",
+                description: "A potent hybrid with fruity flavors and rainbow-colored buds. Known for its strong euphoric and relaxing effects.",
+                effects: ["Euphoric", "Happy", "Relaxed", "Creative"],
+                thc: "31-33%"
+            },
+            // California Indoor Exotics
+            {
+                id: 19,
+                name: "Red Bull",
+                type: "Indica Dominant Hybrid",
+                category: "indoor-exotic",
+                location: "california",
+                price: 1250,
+                image: "red_bull_ca_real.jpeg",
+                description: "An energizing indica-dominant strain with high potency. Provides relaxation while maintaining mental clarity.",
+                effects: ["Relaxed", "Focused", "Happy", "Euphoric"],
+                thc: "31-33%"
+            },
+            {
+                id: 20,
+                name: "Frosted Blueberry Haze",
+                type: "Sativa Dominant Hybrid",
+                category: "indoor-exotic",
+                location: "california",
+                price: 1250,
+                image: "frosted_blueberry_haze_ca_real.jpeg",
+                description: "A sativa-dominant strain with blueberry flavors and frosty appearance. Known for uplifting and energizing effects.",
+                effects: ["Energetic", "Uplifted", "Creative", "Happy"],
+                thc: "27-29%"
+            },
+            {
+                id: 21,
+                name: "Blue Zlushie",
+                type: "Indica Dominant Hybrid",
+                category: "indoor-exotic",
+                location: "california",
+                price: 1250,
+                image: "blue_zlushie_ca_real.jpeg",
+                description: "An indica-dominant strain with blue and purple hues. Provides deep relaxation and stress relief with fruity flavors.",
+                effects: ["Relaxed", "Sleepy", "Happy", "Euphoric"],
+                thc: "29-31%"
+            },
+            {
+                id: 22,
+                name: "Bubble Gum Gelato",
+                type: "Indica Dominant Hybrid",
+                category: "indoor-exotic",
+                location: "california",
+                price: 1400,
+                image: "bubble_gum_gelato_ca_real.jpeg",
+                description: "A sweet indica strain combining bubble gum and gelato flavors. Offers relaxing effects with a pleasant taste profile.",
+                effects: ["Relaxed", "Happy", "Sleepy", "Euphoric"],
+                thc: "27-29%"
+            },
+            {
+                id: 23,
+                name: "Funnel Cake",
+                type: "Sativa Dominant Hybrid",
+                category: "indoor-exotic",
+                location: "california",
+                price: 1400,
+                image: "funnel_cake_ca_real.jpeg",
+                description: "A sativa-dominant strain with dessert-like flavors reminiscent of funnel cake. Provides energizing and uplifting effects.",
+                effects: ["Energetic", "Happy", "Uplifted", "Creative"],
+                thc: "30-32%"
+            },
+            {
+                id: 24,
+                name: "Banana Punch",
+                type: "Hybrid",
+                category: "indoor-exotic",
+                location: "california",
+                price: 1350,
+                image: "banana_punch_ca_real.jpeg",
+                description: "A balanced hybrid with tropical banana flavors. Known for its mood-enhancing and relaxing effects.",
+                effects: ["Happy", "Relaxed", "Euphoric", "Creative"],
+                thc: "30-32%"
+            },
+            {
+                id: 25,
+                name: "Sno Caps",
+                type: "Hybrid",
+                category: "indoor-exotic",
+                location: "california",
+                price: 1450,
+                image: "sno_caps_ca_real.jpeg",
+                description: "An extremely potent hybrid with frosty white appearance. Delivers intense euphoric and relaxing effects.",
+                effects: ["Euphoric", "Relaxed", "Happy", "Creative"],
+                thc: "58-60%"
+            },
+            // California Indoor
+            {
+                id: 26,
+                name: "Cap Junky",
+                type: "Hybrid",
+                category: "indoor",
+                location: "california",
+                price: 1100,
+                image: "cap_junky_ca_real.jpeg",
+                description: "A balanced hybrid strain known for its potent effects and unique flavor profile. Provides both mental stimulation and physical relaxation.",
+                effects: ["Balanced", "Happy", "Relaxed", "Creative"],
+                thc: "25-27%"
+            },
+            {
+                id: 27,
+                name: "Triple Cake",
+                type: "Hybrid",
+                category: "indoor",
+                location: "california",
+                price: 1100,
+                image: "triple_cake_ca_real.jpeg",
+                description: "A dessert-flavored hybrid with cake-like taste and aroma. Offers balanced effects suitable for any time of day.",
+                effects: ["Happy", "Relaxed", "Euphoric", "Creative"],
+                thc: "28-30%"
+            },
+            {
+                id: 28,
+                name: "Jelly Roll",
+                type: "Indica Dominant Hybrid",
+                category: "indoor",
+                location: "california",
+                price: 1100,
+                image: "jelly_roll_ca_real.jpeg",
+                description: "An indica-dominant strain with sweet, fruity flavors. Known for its relaxing and stress-relieving properties.",
+                effects: ["Relaxed", "Happy", "Sleepy", "Euphoric"],
+                thc: "27-29%"
+            },
+            {
+                id: 29,
+                name: "Jack Herer (CA)",
+                type: "Sativa Dominant Hybrid",
+                category: "indoor",
+                location: "california",
+                price: 1100,
+                image: "jack_herer_ca_real.jpeg",
+                description: "The legendary sativa-dominant strain with spicy, pine-scented flavors. California-grown version with clear-headed and creative effects.",
+                effects: ["Energetic", "Creative", "Uplifted", "Focused"],
+                thc: "27-29%"
+            }
+        ];
+
+        let cart = [];
+        let currentCategoryFilter = 'all';
+        let currentLocationFilter = 'all';
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', function() {
+            renderProducts();
+            updateCartDisplay();
+        });
+
+        // Filter functions
+        function filterByCategory(category) {
+            currentCategoryFilter = category;
+            updateFilterButtons('category', category);
+            renderProducts();
+        }
+
+        function filterByLocation(location) {
+            currentLocationFilter = location;
+            updateFilterButtons('location', location);
+            renderProducts();
+        }
+
+        function updateFilterButtons(type, activeValue) {
+            const buttons = document.querySelectorAll(`.filter-btn[onclick*="${type === 'category' ? 'filterByCategory' : 'filterByLocation'}"]`);
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.onclick.toString().includes(`'${activeValue}'`)) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+
+        // Render products
+        function renderProducts() {
+            const grid = document.getElementById('products-grid');
+            let filteredProducts = products;
+
+            // Apply filters
+            if (currentCategoryFilter !== 'all') {
+                filteredProducts = filteredProducts.filter(p => p.category === currentCategoryFilter);
+            }
+            if (currentLocationFilter !== 'all') {
+                filteredProducts = filteredProducts.filter(p => p.location === currentLocationFilter);
+            }
+
+            grid.innerHTML = filteredProducts.map(product => `
+                <div class="product-card">
+                    <img src="${product.image}" alt="${product.name}" class="product-image" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzUwIiBoZWlnaHQ9IjI1MCIgdmlld0JveD0iMCAwIDM1MCAyNTAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzNTAiIGhlaWdodD0iMjUwIiBmaWxsPSIjRjNGNEY2Ii8+CjxwYXRoIGQ9Ik0xNzUgMTAwQzE4OS4zIDEwMCAyMDEgMTExLjcgMjAxIDEyNkMyMDEgMTQwLjMgMTg5LjMgMTUyIDE3NSAxNTJDMTYwLjcgMTUyIDE0OSAxNDAuMyAxNDkgMTI2QzE0OSAxMTEuNyAxNjAuNyAxMDAgMTc1IDEwMFoiIGZpbGw9IiM5Q0E0QUYiLz4KPHBhdGggZD0iTTE2MyAxMTRIMTg3VjEzOEgxNjNWMTE0WiIgZmlsbD0iI0Y5RkFGQiIvPgo8L3N2Zz4K'">
+                    <div class="product-info">
+                        <h3 class="product-name">${product.name}</h3>
+                        <p class="product-type">${product.type}</p>
+                        <span class="product-location">${product.location.charAt(0).toUpperCase() + product.location.slice(1)} ${product.category.replace('-', ' ').replace(/\b\w/g, l => l.toUpperCase())}</span>
+                        <p class="product-description">${product.description}</p>
+                        <div class="product-effects">
+                            ${product.effects.map(effect => `<span class="effect-tag">${effect}</span>`).join('')}
+                        </div>
+                        <div class="product-footer">
+                            <div>
+                                <div class="product-price">$${product.price.toLocaleString()}/lb</div>
+                                <div class="product-thc">THC: ${product.thc}</div>
+                                <div style="font-size: 0.75rem; color: #6b7280; margin-top: 0.25rem;">1 LB Min Order</div>
+                            </div>
+                            <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                <button class="btn btn-primary" onclick="addToCart(${product.id})">Add to Order</button>
+                                <button class="btn btn-secondary" onclick="viewCOA(${product.id})">View COA</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Cart functions
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            const existingItem = cart.find(item => item.id === productId);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    ...product,
+                    quantity: 1
+                });
+            }
+            
+            updateCartDisplay();
+        }
+
+        function removeFromCart(productId) {
+            cart = cart.filter(item => item.id !== productId);
+            updateCartDisplay();
+        }
+
+        function updateQuantity(productId, change) {
+            const item = cart.find(item => item.id === productId);
+            if (item) {
+                item.quantity += change;
+                if (item.quantity <= 0) {
+                    removeFromCart(productId);
+                } else {
+                    updateCartDisplay();
+                }
+            }
+        }
+
+        function updateCartDisplay() {
+            const cartCount = cart.reduce((sum, item) => sum + item.quantity, 0);
+            document.getElementById('cart-count').textContent = cartCount;
+            document.getElementById('cart-header-count').textContent = cartCount;
+            
+            const cartContent = document.getElementById('cart-content');
+            
+            if (cart.length === 0) {
+                cartContent.innerHTML = '<div class="cart-empty">No items in cart</div>';
+            } else {
+                const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+                const tax = subtotal * 0.08;
+                const total = subtotal + tax;
+                
+                cartContent.innerHTML = `
+                    <div class="cart-items">
+                        ${cart.map(item => `
+                            <div class="cart-item">
+                                <img src="${item.image}" alt="${item.name}" class="cart-item-image" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjRjNGNEY2Ii8+CjxwYXRoIGQ9Ik0zMCAyMEMzNS41IDIwIDQwIDI0LjUgNDAgMzBDNDAgMzUuNSAzNS41IDQwIDMwIDQwQzI0LjUgNDAgMjAgMzUuNSAyMCAzMEMyMCAyNC41IDI0LjUgMjAgMzAgMjBaIiBmaWxsPSIjOUNBNEFGIi8+CjxwYXRoIGQ9Ik0yNiAyNkgzNFYzNEgyNlYyNloiIGZpbGw9IiNGOUZBRkIiLz4KPC9zdmc+Cg=='">
+                                <div class="cart-item-info">
+                                    <div class="cart-item-name">${item.name}</div>
+                                    <div class="cart-item-details">${item.location.charAt(0).toUpperCase() + item.location.slice(1)} • ${item.category.replace('-', ' ')}</div>
+                                    <div class="cart-item-price">$${(item.price * item.quantity).toLocaleString()}</div>
+                                </div>
+                                <div class="cart-item-controls">
+                                    <button class="qty-btn" onclick="updateQuantity(${item.id}, -1)">-</button>
+                                    <span>${item.quantity}</span>
+                                    <button class="qty-btn" onclick="updateQuantity(${item.id}, 1)">+</button>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                    <div class="cart-summary">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <span>Subtotal:</span>
+                            <span>$${subtotal.toLocaleString()}</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <span>Tax (8%):</span>
+                            <span>$${tax.toFixed(2)}</span>
+                        </div>
+                        <div class="cart-total">
+                            <span>Total:</span>
+                            <span>$${total.toFixed(2)}</span>
+                        </div>
+                        <div class="cart-actions">
+                            <button class="btn btn-secondary" onclick="clearCart()">Clear Cart</button>
+                            <button class="btn btn-primary" onclick="createInvoice()">Create Invoice</button>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        function toggleCart() {
+            const dropdown = document.getElementById('cart-dropdown');
+            dropdown.classList.toggle('show');
+        }
+
+        function clearCart() {
+            cart = [];
+            updateCartDisplay();
+        }
+
+        function createInvoice() {
+            if (cart.length === 0) {
+                alert('Please add items to cart before creating an invoice.');
+                return;
+            }
+            document.getElementById('invoiceModal').style.display = 'block';
+        }
+
+        function closeInvoiceModal() {
+            document.getElementById('invoiceModal').style.display = 'none';
+            document.getElementById('invoiceForm').reset();
+        }
+
+        function viewCOA(productId) {
+            alert('COA will be available soon. New COAs are being generated for all products.');
+        }
+
+        // Invoice form submission
+        document.getElementById('invoiceForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(e.target);
+            const invoiceData = Object.fromEntries(formData);
+            
+            if (!invoiceData.salesperson || !invoiceData.storeName) {
+                alert('Please fill in required fields: Sales Representative Name and Store Name');
+                return;
+            }
+            
+            generateInvoice(invoiceData);
+        });
+
+        function generateInvoice(customerData) {
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const tax = subtotal * 0.08;
+            const total = subtotal + tax;
+            const invoiceNumber = 'INV-' + Date.now();
+            const currentDate = new Date().toLocaleDateString();
+            
+            const invoiceContent = `
+WEED LEGAL - WHOLESALE INVOICE
+================================
+
+Invoice #: ${invoiceNumber}
+Date: ${currentDate}
+Sales Representative: ${customerData.salesperson}
+
+BILL TO:
+${customerData.storeName}
+${customerData.contactName ? customerData.contactName : ''}
+${customerData.email ? customerData.email : ''}
+${customerData.phone ? customerData.phone : ''}
+${customerData.address ? customerData.address : ''}
+
+ITEMS ORDERED:
+${cart.map(item => `${item.name} (${item.location.charAt(0).toUpperCase() + item.location.slice(1)}) - ${item.quantity} lb @ $${item.price}/lb = $${(item.price * item.quantity).toLocaleString()}`).join('\n')}
+
+SUMMARY:
+Subtotal: $${subtotal.toLocaleString()}
+Tax (8%): $${tax.toFixed(2)}
+Total: $${total.toFixed(2)}
+
+CONTACT:
+Email: info@weed.legal
+Text: 414-241-8123
+
+Thank you for your business!
+            `;
+            
+            // Create and download the invoice
+            const blob = new Blob([invoiceContent], { type: 'text/plain' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `invoice-${invoiceNumber}.txt`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            window.URL.revokeObjectURL(url);
+            
+            // Clear cart and close modal
+            clearCart();
+            closeInvoiceModal();
+            
+            alert('Invoice generated and downloaded successfully!');
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('invoiceModal');
+            if (event.target === modal) {
+                closeInvoiceModal();
+            }
+        }
+
+        // Close cart dropdown when clicking outside
+        document.addEventListener('click', function(event) {
+            const cartBtn = document.querySelector('.cart-btn');
+            const cartDropdown = document.getElementById('cart-dropdown');
+            
+            if (!cartBtn.contains(event.target) && !cartDropdown.contains(event.target)) {
+                cartDropdown.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>
